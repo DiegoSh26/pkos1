@@ -1,0 +1,12 @@
+{
+  "name": "PK OS1",
+  "version": "1.0.0-beta",
+  "target": "ESP32-2432S024R + ILI9341 240x320 + XPT2046",
+  "prototype": [
+    "home",
+    "music",
+    "now_playing",
+    "voice_notes",
+    "studio_piano"
+  ]
+}

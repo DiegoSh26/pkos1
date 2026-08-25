@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MusicOS Beta 1.0.0</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <section class="device" aria-label="Simulador MusicOS">
+      <div class="screen" id="screen">
+        <header class="status">
+          <span id="clock">10:09</span>
+          <div class="status-right">
+            <span class="dot"></span><span>Wi‑Fi</span><span>78%</span>
+          </div>
+        </header>
+        <div id="app"></div>
+        <nav class="dock" id="dock"></nav>
+      </div>
+    </section>
+    <aside class="help">
+      <h1>MusicOS <span>Beta 1.0.0</span></h1>
+      <p>Simulador de interfaz para un reproductor y cuaderno musical portátil.</p>
+      <p><strong>Prueba:</strong> Inicio → Música → una canción → Play; luego Notas → Grabar; y Studio → Piano.</p>
+      <button id="resetBtn">Restablecer demo</button>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
